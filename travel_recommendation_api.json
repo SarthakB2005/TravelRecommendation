@@ -1,0 +1,40 @@
+{
+    "beaches": [
+      {
+        "name": "Bora Bora",
+        "imageUrl": "images/beach1.jpg",
+        "description": "Beautiful tropical beach."
+      },
+      {
+        "name": "Copacabana Beach",
+        "imageUrl": "images/beach2.jpg",
+        "description": "Famous beach in Brazil."
+      }
+    ],
+  
+    "temples": [
+      {
+        "name": "Angkor Wat",
+        "imageUrl": "images/temple1.jpg",
+        "description": "Historic temple in Cambodia."
+      },
+      {
+        "name": "Taj Mahal",
+        "imageUrl": "images/temple2.jpg",
+        "description": "Famous monument in India."
+      }
+    ],
+  
+    "countries": [
+      {
+        "name": "Australia",
+        "imageUrl": "images/country1.jpg",
+        "description": "Sydney Opera House."
+      },
+      {
+        "name": "Japan",
+        "imageUrl": "images/country2.jpg",
+        "description": "Beautiful country in Asia."
+      }
+    ]
+  }
